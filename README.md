@@ -31,8 +31,7 @@ I build **ETL pipelines**, design **data models**, and explore **machine learnin
 ### ⚙️ Tech Stack
 **Languages:** Python, SQL  
 **Data Tools:** Pandas, NumPy, Matplotlib, Scikit-learn  
-**Data Engineering:** Apache Airflow, PostgreSQL, Docker, Databricks, Spark, Delta Lake  
-**Visualization:** Power BI, Tableau  
+**Data Engineering:** Apache Airflow, PostgreSQL, Docker, Databricks, Spark, Delta Lake    
 **Cloud:** Azure, GCP, AWS (learning)  
 **Other:** Git, GitHub Actions, Linux
 
